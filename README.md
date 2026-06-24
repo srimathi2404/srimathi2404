@@ -1,17 +1,34 @@
-## Hi there, I'm Srimathi R 👋
 
-🎓 M.Tech in Artificial Intelligence @ Indian Institute of Science (2027) | B.Sc. Data Science & Applications (IIT Madras) | B.E. Computer Science (Easwari Engineering College) 
+![Header](./banner.png) 
 
-🔭 I'm currently exploring LLM applications, GenAI and Machine learning.
+<h1 align="center">Hey, I'm <b>Srimathi R</b> 👋</h1>
+<h3 align="center">M.Tech (AI) @ IISc Bangalore†  |  B.Sc. (DS) @ IIT Madras  |  B.E. (CS) @ Esawari Engg. College </h3>
+<p align="center">
+  <a href="https://srimathi2404.github.io">🙋‍♂️ Portfolio</a> •
+  <a href="https://www.linkedin.com/in/srimathi-rengarajan-003978237/"> 🔗LinkedIn</a>
+</p>
 
-🌱 I'm currently learning new optimization techniques and deepening my understanding of NLP and LLM-driven systems.
+### Featured Repos
+- [MegaDNA](https://github.com/srimathi2404/MegaDNA_fine_tuned)
+- [Automatic insight generator](https://github.com/srimathi2404/Automatic-Insight-generator)
 
-👯 I'm looking to collaborate on projects involving **RAG pipelines, LLM tooling, and applied ML research**.
+#### Current Research :
+- GraphML @ IISc
 
-🛠️ Tech I work with: `Python` `SQL` `LangChain` `HuggingFace` `Scikit-learn` `Pandas` `NumPy` `Vue.js` `Streamlit`
-
-📄 Published research on **Machine Unlearning** in IEEE.
-
-
+### Highlights
+- 📜 **Research paper** — Published on Machine Unlearning in IEEE
+- 🏆 **Academic Excellence Award - IITM** — Awarded in the BS Data Science program at IITM
+- 🏆 **Star of Rotaract Award** — Awarded by the Rotary International Club for outstanding social responsibility
 
 ⚡ Fun fact: I've led tech fests with 5,000+ attendees and raised funds for cleft-lip and prosthetic-leg surgeries through Rotaract!
+
+### Stack
+Tech Stack: `Python` `SQL` `LangChain` `HuggingFace` `Scikit-learn` `Pandas` `NumPy` `Vue.js` `Streamlit`
+
+---
+
+⌘ I'm looking to collaborate on projects involving **RAG pipelines, LLM tooling, and applied ML research**.
+
+† Curerntly pursuing M.Tech AI @ IISc
+
+
